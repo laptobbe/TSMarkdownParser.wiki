@@ -9,7 +9,7 @@
 * `- list item`
 * `![text](image)`
 * `[text](link)`
-* `\`monospace\``
+* ``` `monospace` ```
 * `**strong**`
 * `__strong__`
 * `*emphasis*`
